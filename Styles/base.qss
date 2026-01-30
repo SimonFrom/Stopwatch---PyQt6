@@ -1,0 +1,27 @@
+QWidget {
+    background-color: #020617;
+    color: #e5e7eb;
+
+}
+
+QLCDNumber {
+    background-color: #020617;
+    color: white;
+    border-radius: 16px;
+}
+
+QPushButton {
+    background-color: #020617;
+    border: 1px solid #334155;
+    border-radius: 10px;
+    padding: 8px 16px;
+    font-family: "JetBrains Mono-Medium";
+}
+
+QPushButton:hover {
+    background-color: #1e293b;
+}
+
+QPushButton:pressed {
+    background-color: #020617;
+}
